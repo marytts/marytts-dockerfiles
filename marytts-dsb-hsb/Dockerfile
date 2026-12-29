@@ -6,8 +6,8 @@ RUN export DEBIAN_FRONTEND=noninteractive \
       unzip
 
 WORKDIR /work/marytts
-ADD --checksum=sha256:c43c4e52ab0ab2e3d9a2709456bd01578f66f36a719d2ffd0919734a86d4d77d \
-    https://github.com/marytts/marytts/archive/1c2aaa0751b7cef8ae83216dd78b4c61232b3840.tar.gz \
+ADD --checksum=sha256:da916aa6b5db1842dda36baf96b9fefa593ef2d4549efaeff8225b767c681b29 \
+    https://github.com/marytts/marytts/archive/59eaf04f901bcce666c0c609d683d645b46903ff.tar.gz \
     marytts.tar.gz
 
 RUN tar -xzf marytts.tar.gz --strip-components 1
@@ -35,7 +35,7 @@ ADD --checksum=sha256:846f6e7d40b0737041d392e1f31260349637f29215ff2b89cdbc1c1e7d
 ADD --checksum=sha256:c418d6aab4db4f1f70983d355de8d7c1e755c754820a92294da2e5f5081022cc \
   https://repo1.maven.org/maven2/org/apache/commons/commons-csv/1.9.0/commons-csv-1.9.0.jar lib/
 
-FROM alpine:3.20
+FROM alpine:3.25.1
 
 RUN apk add --no-cache \
     curl \

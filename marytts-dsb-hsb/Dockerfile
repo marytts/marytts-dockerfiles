@@ -6,8 +6,8 @@ RUN export DEBIAN_FRONTEND=noninteractive \
       unzip
 
 WORKDIR /work/marytts
-ADD --checksum=sha256:c43c4e52ab0ab2e3d9a2709456bd01578f66f36a719d2ffd0919734a86d4d77d \
-    https://github.com/marytts/marytts/archive/1c2aaa0751b7cef8ae83216dd78b4c61232b3840.tar.gz \
+ADD --checksum=sha256:da916aa6b5db1842dda36baf96b9fefa593ef2d4549efaeff8225b767c681b29 \
+    https://github.com/marytts/marytts/archive/59eaf04f901bcce666c0c609d683d645b46903ff.tar.gz \
     marytts.tar.gz
 
 RUN tar -xzf marytts.tar.gz --strip-components 1

@@ -35,7 +35,7 @@ ADD --checksum=sha256:846f6e7d40b0737041d392e1f31260349637f29215ff2b89cdbc1c1e7d
 ADD --checksum=sha256:c418d6aab4db4f1f70983d355de8d7c1e755c754820a92294da2e5f5081022cc \
   https://repo1.maven.org/maven2/org/apache/commons/commons-csv/1.9.0/commons-csv-1.9.0.jar lib/
 
-FROM alpine:3.20
+FROM alpine:3.25.1
 
 RUN apk add --no-cache \
     curl \
